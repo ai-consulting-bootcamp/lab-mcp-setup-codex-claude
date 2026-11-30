@@ -1,7 +1,5 @@
 # Wire your IDE to the protocol era
 
-**Track:** Module 3 — RAG, LangChain, agents · **When:** Week 4, Day 5 · **Status:** Optional / Extra
-
 This repository contains everything you need for this lab.
 
 ## Files
